@@ -1,0 +1,6 @@
+{
+  "name": "ePramuka",
+  "description": "Aplikasi web pemilihan ketua dan wakil ketua Dewan Ambalan Pramuka berbasis Vue 3, Bootstrap 5, dan Supabase dengan jaminan keamanan satu suara dan kerahasiaan pemilih.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

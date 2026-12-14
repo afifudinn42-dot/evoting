@@ -1,0 +1,196 @@
+:root {
+  --ep-bg: #f6f7f9;
+  --ep-surface: #ffffff;
+  --ep-surface-muted: #f1f4f6;
+  --ep-border: #e2e8f0;
+  --ep-ink: #0f172a;
+  --ep-muted: #475569;
+  --ep-pine: #14532d;
+  --ep-pine-hover: #0f3f22;
+  --ep-pine-soft: #ecfdf5;
+  --ep-gold: #b45309;
+  --ep-gold-soft: #fffbeb;
+  --ep-brown: #6b3e26;
+  --ep-brown-dark: #4e2c1b;
+  --ep-brown-light: #8b5a2b;
+  --ep-brown-soft: #f5ebe4;
+  --bs-primary: #14532d;
+  --bs-primary-rgb: 20, 83, 45;
+  --bs-body-font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --bs-body-bg: #f6f7f9;
+  --bs-body-color: #0f172a;
+}
+
+html,
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--ep-bg);
+  color: var(--ep-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ep-card {
+  background-color: var(--ep-surface);
+  border: 1.5px solid #c29d76;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(92, 52, 29, 0.06);
+}
+
+.ep-stat-frame {
+  background-color: var(--ep-surface);
+  border: 1.5px solid #8b5a2b;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(92, 52, 29, 0.06);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.ep-stat-frame:hover {
+  box-shadow: 0 4px 10px rgba(92, 52, 29, 0.1);
+}
+
+.ep-btn-primary {
+  background-color: var(--ep-pine);
+  border-color: var(--ep-pine);
+  color: #ffffff;
+  font-weight: 600;
+  transition: background-color 0.16s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ep-btn-primary:hover,
+.ep-btn-primary:focus-visible {
+  background-color: var(--ep-pine-hover);
+  border-color: var(--ep-pine-hover);
+  color: #ffffff;
+}
+
+.ep-btn-primary:disabled {
+  background-color: #64748b;
+  border-color: #64748b;
+  color: #ffffff;
+}
+
+.ep-btn-outline {
+  border: 1px solid var(--ep-border);
+  background-color: #ffffff;
+  color: var(--ep-ink);
+  font-weight: 500;
+}
+
+.ep-btn-outline:hover {
+  background-color: var(--ep-surface-muted);
+  border-color: #cbd5e1;
+  color: var(--ep-ink);
+}
+
+/* Admin Sidebar */
+.ep-admin-shell {
+  min-height: 100vh;
+  display: flex;
+  background-color: var(--ep-bg);
+}
+
+.ep-sidebar {
+  width: 264px;
+  flex-shrink: 0;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #1e293b;
+}
+
+.ep-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6875rem 0.875rem;
+  border-radius: 8px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.ep-sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.ep-sidebar-link.active {
+  background-color: #166534;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.ep-main-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ep-topbar {
+  background-color: var(--ep-surface);
+  border-bottom: 1px solid var(--ep-border);
+  min-height: 64px;
+}
+
+.ep-table th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ep-muted);
+  letter-spacing: 0.02em;
+  background-color: var(--ep-surface-muted);
+  border-bottom: 1px solid var(--ep-border);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  white-space: nowrap;
+}
+
+.ep-table td {
+  vertical-align: middle;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-color: var(--ep-border);
+}
+
+.ep-kandidat-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background-color: var(--ep-surface-muted);
+}
+
+.ep-logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--ep-border);
+  background-color: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #166534;
+  box-shadow: 0 0 0 0.2rem rgba(20, 83, 45, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
